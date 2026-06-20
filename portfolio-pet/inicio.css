@@ -1,0 +1,135 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9f6f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho / Hero */
+.hero {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 5px solid #ffb3ba;
+}
+
+.hero-content .profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    color: #4a4a4a;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #6a6a6a;
+    max-width: 60px;
+    margin: 0 auto;
+}
+
+/* Seção Sobre Mim */
+.about {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.about h2,
+.gallery h2 {
+    color: #ff6f61;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #fecfef;
+    padding-bottom: 5px;
+}
+
+.skills {
+    margin-top: 20px;
+    background-color: #fff5f5;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.skills h3 {
+    font-size: 1.1rem;
+    color: #4a4a4a;
+    margin-bottom: 10px;
+}
+
+.skills ul {
+    list-style-type: "🐾 ";
+    margin-left: 20px;
+}
+
+/* Galeria de Fotos */
+.gallery {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.grid-item img:hover {
+    transform: scale(1.05);
+}
+
+/* Rodapé */
+footer {
+    background-color: #4a4a4a;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+}
+
+footer a {
+    color: #ff9a9e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    margin: 15px 0;
+}
+
+.copyright {
+    font-size: 0.85rem;
+    color: #bbb;
+}
